@@ -1,0 +1,17 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  display: block;
+}
+img {
+  width: 200px;
+}
+
+body {
+  text-align: center;
+  font-family: 'Times New Roman';
+  background: gray;
+  color: blue;
+}
